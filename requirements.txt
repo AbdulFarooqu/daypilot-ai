@@ -1,3 +1,4 @@
+openai-whisper==20250625
 altair==5.5.0
 attrs==26.1.0
 blinker==1.9.0
